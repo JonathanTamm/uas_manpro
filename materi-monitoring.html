@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi: Monitoring & Controlling</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="sticky-nav">
+    <div class="nav-links">
+        <a href="index.html">🏠 Home</a>
+        <span class="sep">/</span>
+        <a href="materi-executing.html">← Topik 11</a>
+        <span class="sep">/</span>
+        <a class="active">Topik 12</a>
+        <span class="sep">/</span>
+        <a href="materi-closing.html">Topik 13 →</a>
+    </div>
+    <div class="nav-brand">✨ Made by Chill House</div>
+</nav>
+<div class="container">
+    
+
+    <header>
+        <div class="badge">Topik 12 + Studi Kasus</div>
+        <h1>Monitoring & Controlling Projects</h1>
+        <p>Memastikan proyek tetap di jalur — jika keluar jalur, tahu cara mengembalikannya.</p>
+    </header>
+
+    <!-- ===== SECTION 0: WORK PERFORMANCE ===== -->
+    <section class="content-section">
+        <h2>0. Aliran Informasi Proyek (Sering Keluar Ujian!)</h2>
+        <p>Selama proyek berjalan, informasi mengalir dalam 3 tahap (dari mentah ke laporan akhir):</p>
+        <ol>
+            <li><strong>Work Performance Data (WPD):</strong> Data mentah observasi murni saat eksekusi. (Contoh: "Hari ini kita selesai mengecor 5 tiang" atau "Biaya aktual Rp 50 juta"). Output dari proses <em>Direct and Manage Project Work</em>.</li>
+            <li><strong>Work Performance Information (WPI):</strong> Data mentah (WPD) yang sudah dianalisis dan dibandingkan dengan rencana (baseline). (Contoh: "Kita baru selesai mengecor 5 tiang padahal targetnya 8, berarti kita terlambat"). Dihasilkan di berbagai proses <em>Controlling</em>.</li>
+            <li><strong>Work Performance Reports (WPR):</strong> Kumpulan WPI yang diformat menjadi laporan resmi (grafik, status report, dashboard) untuk disebarkan ke stakeholder. Dihasilkan di <em>Monitor & Control Project Work</em>.</li>
+        </ol>
+    </section>
+
+    <!-- ===== SECTION 1: EVM ===== -->
+    <section class="content-section">
+        <h2>1. Earned Value Management (EVM)</h2>
+
+        <p>Senjata utama PM untuk mengukur kesehatan proyek dari segi <strong>Waktu</strong> dan <strong>Biaya</strong> secara terintegrasi. Pahami 3 pilar ini:</p>
+
+        <table>
+            <tr><th>Istilah</th><th>Singkatan</th><th>Arti</th><th>Cara Hitung</th></tr>
+            <tr><td><strong>Planned Value</strong></td><td>PV</td><td>Nilai pekerjaan yang <em>seharusnya</em> sudah selesai berdasarkan jadwal</td><td>% rencana × BAC</td></tr>
+            <tr><td><strong>Earned Value</strong></td><td>EV</td><td>Nilai pekerjaan yang <em>sebenarnya</em> sudah selesai (kinerja nyata)</td><td>% aktual selesai × BAC</td></tr>
+            <tr><td><strong>Actual Cost</strong></td><td>AC</td><td>Biaya <em>sesungguhnya</em> yang sudah dikeluarkan</td><td>Dari data keuangan aktual</td></tr>
+            <tr><td><strong>Budget at Completion</strong></td><td>BAC</td><td>Total anggaran keseluruhan proyek</td><td>Ditentukan di awal</td></tr>
+        </table>
+
+        <div class="highlight-box">
+            <strong>📌 Cara Cepat Menilai Proyek:</strong><br>
+            <strong>EV > AC</strong> = Under budget (hemat 💰) | <strong>EV < AC</strong> = Over budget (boros 🔴)<br>
+            <strong>EV > PV</strong> = Ahead of schedule (cepat ⚡) | <strong>EV < PV</strong> = Behind schedule (lambat 🐢)
+        </div>
+
+        <h3>1.1. Rumus Variance (Selisih)</h3>
+        <div class="formula">
+            <span class="label">CV (Cost Variance)</span> = EV − AC<br>
+            &nbsp;&nbsp;→ Positif = Under budget (bagus) | Negatif = Over budget (jelek)<br><br>
+            <span class="label">SV (Schedule Variance)</span> = EV − PV<br>
+            &nbsp;&nbsp;→ Positif = Ahead of schedule | Negatif = Behind schedule
+        </div>
+
+        <h3>1.2. Rumus Index (Indeks Efisiensi)</h3>
+        <div class="formula">
+            <span class="label">CPI (Cost Performance Index)</span> = EV / AC<br>
+            &nbsp;&nbsp;→ > 1 = Efisien (bagus) | < 1 = Boros (jelek)<br><br>
+            <span class="label">SPI (Schedule Performance Index)</span> = EV / PV<br>
+            &nbsp;&nbsp;→ > 1 = Cepat | < 1 = Lambat
+        </div>
+
+        <div class="mnemonic-box">
+            <h4>🧠 Cara Menghapal Rumus EVM:</h4>
+            <p>Semua rumus dimulai dari <strong>EV</strong>:<br>
+            - <strong>Variance</strong> = EV <em>minus</em> sesuatu (CV = EV−AC, SV = EV−PV)<br>
+            - <strong>Index</strong> = EV <em>dibagi</em> sesuatu (CPI = EV/AC, SPI = EV/PV)<br>
+            - <strong>C</strong>ost selalu pakai <strong>A</strong>C, <strong>S</strong>chedule selalu pakai <strong>P</strong>V</p>
+        </div>
+
+        <h3>1.3. Rumus Forecasting (Peramalan)</h3>
+        <div class="formula">
+            <span class="label">EAC (Estimate at Completion)</span> = BAC / CPI<br>
+            &nbsp;&nbsp;→ Perkiraan total biaya proyek jika tren saat ini berlanjut<br><br>
+            <span class="label">ETC (Estimate to Complete)</span> = EAC − AC<br>
+            &nbsp;&nbsp;→ Perkiraan biaya yang masih harus dikeluarkan<br><br>
+            <span class="label">VAC (Variance at Completion)</span> = BAC − EAC<br>
+            &nbsp;&nbsp;→ Perkiraan selisih budget di akhir proyek<br><br>
+            <span class="label">TCPI (To-Complete Performance Index)</span> = (BAC − EV) / (BAC − AC)<br>
+            &nbsp;&nbsp;→ Efisiensi yang harus dicapai untuk selesai sesuai budget
+        </div>
+
+        <div class="example-box">
+            <h4>📝 Studi Kasus EVM: Proyek Universitas X</h4>
+            <p><strong>Data:</strong> BAC = Rp 500 juta, durasi 10 bulan. Evaluasi di bulan ke-4.<br>
+            PV (rencana bulan ke-4) = Rp 200 juta, EV (aktual selesai) = Rp 150 juta, AC (biaya aktual) = Rp 180 juta.</p>
+            <p><strong>Analisis:</strong></p>
+            <ul>
+                <li>CV = EV − AC = 150 − 180 = <strong>−30 juta</strong> → Over budget 🔴</li>
+                <li>SV = EV − PV = 150 − 200 = <strong>−50 juta</strong> → Behind schedule 🔴</li>
+                <li>CPI = EV / AC = 150 / 180 = <strong>0.83</strong> → Setiap Rp 1 yang dikeluarkan hanya menghasilkan Rp 0.83 nilai pekerjaan</li>
+                <li>SPI = EV / PV = 150 / 200 = <strong>0.75</strong> → Hanya 75% dari jadwal yang tercapai</li>
+                <li>EAC = BAC / CPI = 500 / 0.83 = <strong>Rp 602 juta</strong> → Proyek diperkirakan over budget Rp 102 juta!</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- ===== SECTION 2: QUALITY CONTROL ===== -->
+    <section class="content-section">
+        <h2>2. Quality Control & 7 Basic Tools of Quality</h2>
+
+        <p>QC berada di fase <strong>Monitoring & Controlling</strong>. Tujuan: memeriksa <strong>deliverables</strong> (hasil kerja) apakah sudah memenuhi standar sebelum diserahkan ke pelanggan.</p>
+
+        <h3>Tujuh Alat Dasar Kualitas (7 Basic Tools of Quality)</h3>
+        <ol>
+            <li><strong>Cause-and-Effect Diagram (Fishbone/Ishikawa)</strong> — Diagram tulang ikan untuk mencari <strong>akar penyebab (root cause)</strong> masalah. Kategori: Man, Machine, Method, Material, Mother Nature, Measurement.</li>
+            <li><strong>Control Charts</strong> — Grafik garis yang menunjukkan apakah proses <strong>stabil (in control)</strong> atau tidak.
+                <ul>
+                    <li><strong>Control Limits (UCL & LCL):</strong> Batas atas dan bawah yang ditentukan secara statistik dari proses itu sendiri (biasanya ±3 sigma). Jika melewati ini, proses dianggap "out of control".</li>
+                    <li><strong>Specification Limits:</strong> Batas atas dan bawah yang ditentukan oleh <strong>Pelanggan (Customer)</strong>.</li>
+                    <li><strong>⚠️ Jebakan Ujian:</strong> Control Limits dibuat berdasarkan kemampuan proses, Specification Limits dibuat berdasarkan permintaan pelanggan!</li>
+                </ul>
+            </li>
+            <li><strong>Checksheet (Tally Sheet)</strong> — Formulir sederhana untuk <strong>mengumpulkan dan menghitung frekuensi data</strong> secara terstruktur (contoh: berapa kali server down per minggu).</li>
+            <li><strong>Scatter Diagram</strong> — Menunjukkan <strong>hubungan/korelasi antara 2 variabel</strong> (contoh: apakah jumlah training berbanding lurus dengan produktivitas?).</li>
+            <li><strong>Histogram</strong> — Diagram batang yang menunjukkan <strong>distribusi frekuensi</strong> data.</li>
+            <li><strong>Pareto Chart</strong> — Histogram terurut dari terbesar ke terkecil + garis kumulatif. Berdasarkan <strong>aturan 80/20</strong>: menyelesaikan <strong>20% masalah utama</strong> akan menghilangkan <strong>80% keluhan</strong>.</li>
+            <li><strong>Flowchart</strong> — Diagram alur logika proses untuk melihat di mana letak masalah.</li>
+        </ol>
+
+        <div class="mnemonic-box">
+            <h4>🧠 Hapal 7 Tools: "CC-CS-HP-F"</h4>
+            <p><strong>C</strong>ause-and-Effect, <strong>C</strong>ontrol Chart, <strong>C</strong>hecksheet, <strong>S</strong>catter, <strong>H</strong>istogram, <strong>P</strong>areto, <strong>F</strong>lowchart</p>
+        </div>
+
+        <h3>Seven Run Rule (Control Chart)</h3>
+        <p>Indikasi proses <strong>"out of control"</strong> (non-random/ada masalah sistematis) pada control chart adalah jika terdapat:</p>
+        <ul>
+            <li><strong>7 data berturut-turut di ATAS rata-rata</strong></li>
+            <li><strong>7 data berturut-turut di BAWAH rata-rata</strong></li>
+            <li><strong>7 data berturut-turut mengalami KENAIKAN terus-menerus</strong></li>
+            <li><strong>7 data berturut-turut mengalami PENURUNAN terus-menerus</strong></li>
+        </ul>
+
+        <div class="warning-box">
+            <strong>⚠️ Sering Keluar:</strong> "Tujuh data berturut-turut mengalami kenaikan" = <strong>out of control</strong> menurut Seven Run Rule. Ini pola <strong>non-random</strong> yang harus diselidiki.
+        </div>
+
+        <div class="example-box">
+            <h4>📝 Studi Kasus QC: Sistem Ticketing TransJakarta</h4>
+            <p>Dari 450 keluhan pengguna, dianalisis menggunakan:</p>
+            <ul>
+                <li><strong>Checksheet</strong> — Menghitung frekuensi tiap kategori keluhan (Gagal Login: 180, Error Pembayaran: 120, Delay Notifikasi: 75, dll)</li>
+                <li><strong>Pareto Chart</strong> — "Gagal Login" dan "Error Pembayaran" menyumbang >66% keluhan → fokus perbaiki 2 ini dulu (80/20 rule)</li>
+                <li><strong>Fishbone Diagram</strong> — Menggali akar penyebab "Gagal Login" (Man: user lupa password, Machine: server overload, Method: session timeout terlalu pendek, dll)</li>
+                <li><strong>Control Chart</strong> — Memantau apakah jumlah keluhan harian stabil atau menunjukkan tren</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- ===== SECTION 3: COST CONTROL ===== -->
+    <section class="content-section">
+        <h2>3. Cost of Quality</h2>
+        <p>Biaya kualitas terbagi menjadi:</p>
+        <table>
+            <tr><th>Kategori</th><th>Penjelasan</th><th>Contoh</th></tr>
+            <tr><td><strong>Prevention Cost</strong></td><td>Biaya pencegahan defect</td><td>Training, review desain, quality planning</td></tr>
+            <tr><td><strong>Appraisal Cost</strong></td><td>Biaya evaluasi/pengujian</td><td>Testing, inspeksi, audit</td></tr>
+            <tr><td><strong>Internal Failure Cost</strong></td><td>Biaya perbaikan defect <strong>SEBELUM</strong> sampai ke end user</td><td>Rework, fix bug di staging</td></tr>
+            <tr><td><strong>External Failure Cost</strong></td><td>Biaya perbaikan defect <strong>SETELAH</strong> sampai ke end user</td><td>Warranty, recall, complaint handling</td></tr>
+        </table>
+
+        <div class="warning-box">
+            <strong>⚠️ Poin Ujian:</strong> Biaya untuk memperbaiki cacat <strong>sebelum</strong> sampai ke end user = <strong>Internal Failure Cost</strong> (bukan Appraisal Cost!).
+        </div>
+    </section>
+
+    <!-- ===== SECTION 4: SCOPE & CHANGE ===== -->
+    <section class="content-section">
+        <h2>4. Scope Validation & Integrated Change Control</h2>
+
+        <h3>4.1. Validate Scope vs Control Scope</h3>
+        <ul>
+            <li><strong>Validate Scope</strong> — Mendapatkan <strong>tanda tangan/persetujuan formal (formal acceptance)</strong> dari customer bahwa deliverable sudah sesuai requirement. Tool: <strong>Inspection</strong>.</li>
+            <li><strong>Control Scope</strong> — Menjaga agar scope proyek tidak berubah secara liar.</li>
+        </ul>
+
+        <h4>⚠️ Scope Creep vs Gold Plating (Sering Keluar Ujian!)</h4>
+        <ul>
+            <li><strong>Scope Creep:</strong> Tambahan fitur 'liar' dari <strong>pihak Customer/Client</strong> secara diam-diam tanpa persetujuan resmi (tanpa melalui Change Control Board) dan tanpa mengubah baseline (budget/waktu). <strong>(Buruk)</strong></li>
+            <li><strong>Gold Plating:</strong> Tambahan fitur ekstra yang diberikan oleh <strong>pihak Tim Proyek/Developer</strong> secara sukarela untuk "menyenangkan" klien, padahal klien tidak memintanya. <strong>(Juga Buruk! PMP sangat melarang Gold Plating karena membuang waktu/budget).</strong></li>
+        </ul>
+
+        <h3>4.2. Perform Integrated Change Control & Configuration Management</h3>
+        <p>Proses untuk meninjau, mengevaluasi, dan menyetujui/menolak <strong>Change Requests</strong> secara terintegrasi. Melibatkan <strong>Change Control Board (CCB)</strong> — sekelompok orang yang berwenang menyetujui atau menolak perubahan.</p>
+        <ul>
+            <li>Setiap perubahan harus didokumentasikan dalam <strong>Change Request Form</strong>.</li>
+            <li>Perubahan yang disetujui harus diupdate ke <strong>Project Management Plan</strong> (baseline baru).</li>
+            <li><strong>Configuration Management System:</strong> Sub-sistem untuk memastikan bahwa spesifikasi produk (versi kode, versi dokumen, rancangan fisik) yang digunakan selalu merupakan <strong>versi terbaru yang sah</strong>. (Misalnya: mencegah developer mengedit file versi lama).</li>
+        </ul>
+
+        <h3>4.3. Testing dalam QC</h3>
+        <ul>
+            <li><strong>Unit Testing</strong> — Menguji komponen terkecil (fungsi/modul) secara terisolasi.</li>
+            <li><strong>Integration Testing</strong> — Menguji fungsionalitas antara modul/kelompok komponen.</li>
+            <li><strong>System Testing</strong> — Menguji keseluruhan sistem secara terintegrasi.</li>
+            <li><strong>User Acceptance Testing (UAT)</strong> — Pengujian oleh end-user sebelum go-live.</li>
+        </ul>
+
+        <div class="highlight-box">
+            <strong>📌 Poin Ujian:</strong> <strong>Integration Testing</strong> = menguji fungsionalitas antar modul/kelompok komponen. Sering ditanyakan sebagai soal pilihan ganda!
+        </div>
+    </section>
+
+    <!-- ===== SECTION 5: AGILE ===== -->
+    <section class="content-section">
+        <h2>5. Monitoring & Controlling di Konteks Agile</h2>
+        <ul>
+            <li><strong>Burndown Chart</strong> — Menunjukkan sisa pekerjaan yang harus diselesaikan vs waktu (garis menurun = bagus).</li>
+            <li><strong>Burnup Chart</strong> — Menunjukkan pekerjaan yang sudah selesai vs total scope (garis naik = bagus).</li>
+            <li><strong>Velocity Chart</strong> — Mengukur kecepatan tim per sprint (berapa story points yang diselesaikan).</li>
+            <li><strong>Cumulative Flow Diagram</strong> — Menunjukkan aliran pekerjaan (To Do, In Progress, Done) sepanjang waktu.</li>
+        </ul>
+    </section>
+
+    <!-- ========== POIN PENTING & TIPS MENGHAFAL ========== -->
+    <section style="margin-top: 3rem;">
+        <div class="summary-box" style="background: rgba(16, 185, 129, 0.05); border: 1px solid rgba(16, 185, 129, 0.2); border-radius: 10px; padding: 1.5rem; margin-bottom: 1.5rem;">
+            <h3 style="color: var(--accent); margin-top: 0; display: flex; align-items: center; gap: 10px;">📌 Poin-Poin Penting (WAJIB DIHAPAL)</h3>
+            <h4 style="color: #10b981; margin-bottom: 1rem;">✅ Ringkasan Kunci untuk UAS</h4>
+            <ol style="color: var(--text-light); padding-left: 1.5rem; line-height: 1.8;">
+                <li><strong>Scope Creep vs Gold Plating</strong>: Scope Creep = Tambahan fitur dari luar (klien) tanpa izin resmi (CCB). Gold Plating = Tambahan fitur dari inisiatif internal tim.</li>
+                <li><strong>Work Performance Data (WPD)</strong>: Data mentah dari lapangan. Setelah diolah menjadi <em>Information</em> (WPI), lalu dikompilasi jadi <em>Reports</em> (WPR).</li>
+                <li><strong>Earned Value Management (EVM)</strong>: Variabel utamanya adalah PV (Rencana), EV (Fisik Selesai), dan AC (Uang Keluar).</li>
+                <li><strong>Rumus Kinerja (Indeks)</strong>: <code>SPI = EV / PV</code>, <code>CPI = EV / AC</code>. Jika kurang dari 1, berarti proyek bermasalah.</li>
+                <li><strong>Rumus Varians (Selisih)</strong>: <code>SV = EV - PV</code>, <code>CV = EV - AC</code>. Jika negatif, berarti proyek bermasalah.</li>
+                <li><strong>7 Basic Tools of Quality</strong>: Ishikawa/Fishbone (Cari akar masalah), Pareto (Aturan 80/20), Control Chart (Melihat stabilitas proses), Scatter Diagram (Melihat korelasi).</li>
+            </ol>
+        </div>
+
+        <div class="mnemonic-box" style="background: linear-gradient(145deg, rgba(30,30,40,1) 0%, rgba(20,20,25,1) 100%); border: 1px solid rgba(255, 165, 0, 0.2); border-radius: 10px; padding: 1.5rem; margin-bottom: 3rem;">
+            <h3 style="color: #FFA500; margin-top: 0; display: flex; align-items: center; gap: 10px;">🧠 TIPS MENGHAFAL — Monitoring & Controlling</h3>
+            <ol style="color: var(--text-light); padding-left: 1.5rem; line-height: 1.8;">
+                <li><strong>"EVM selalu dari EV"</strong> &rarr; Semua rumus EVM (SV, CV, SPI, CPI) dimulai dengan huruf EV di depan. (Contoh: EV - PV, EV / AC).</li>
+                <li><strong>"Schedule = PV, Cost = AC"</strong> &rarr; Ingat bahwa S selalu pasangannya P (Schedule pakai PV), sedangkan C pasangannya A (Cost pakai AC).</li>
+                <li><strong>"Negatif atau &lt; 1 = BURUK"</strong> &rarr; Berlaku untuk semua hitungan EVM! Jika CV/SV negatif, atau CPI/SPI kurang dari 1, proyek sedang celaka.</li>
+                <li><strong>"Creep = Klien, Gold = Tim"</strong> &rarr; Cara cepat bedakan Scope Creep (dari pihak klien) dan Gold Plating (inisiatif sok rajin dari tim developer).</li>
+                <li><strong>"Pareto = 80/20"</strong> &rarr; Selesaikan 20% akar masalah untuk memberantas 80% defect/error.</li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- ===== QUIZ ===== -->
+    <section class="quiz-container" id="quiz-section">
+        <h2>📝 Latihan Soal: Monitoring & Controlling</h2>
+        <form id="quiz-form">
+
+            <div class="question">
+                <h4><span class="question-number">1</span> Proyek memiliki PV = Rp 200 jt, EV = Rp 150 jt, AC = Rp 180 jt. Status proyek ini adalah...</h4>
+                <div class="options">
+                    <label class="option-label"><input type="radio" name="q1" value="A"> Ahead of schedule, under budget</label>
+                    <label class="option-label"><input type="radio" name="q1" value="B" data-correct="true"> Behind schedule, over budget</label>
+                    <label class="option-label"><input type="radio" name="q1" value="C"> Behind schedule, under budget</label>
+                    <label class="option-label"><input type="radio" name="q1" value="D"> Ahead of schedule, over budget</label>
+                </div>
+                <div class="feedback"></div>
+                <div class="review-text"><strong>Pembahasan:</strong> EV(150) < PV(200) = behind schedule. EV(150) < AC(180) = over budget.</div>
+            </div>
+
+            <div class="question">
+                <h4><span class="question-number">2</span> BAC = 500 jt, EV = 150 jt, AC = 180 jt. Berapa CPI proyek ini?</h4>
+                <div class="options">
+                    <label class="option-label"><input type="radio" name="q2" value="A"> 0.75</label>
+                    <label class="option-label"><input type="radio" name="q2" value="B" data-correct="true"> 0.83</label>
+                    <label class="option-label"><input type="radio" name="q2" value="C"> 1.20</label>
+                    <label class="option-label"><input type="radio" name="q2" value="D"> 1.33</label>
+                </div>
+                <div class="feedback"></div>
+                <div class="review-text"><strong>Pembahasan:</strong> CPI = EV/AC = 150/180 = <strong>0.83</strong>. Kurang dari 1 berarti over budget.</div>
+            </div>
+
+            <div class="question">
+                <h4><span class="question-number">3</span> Indikasi "out of control" menurut Seven Run Rule pada Control Chart adalah...</h4>
+                <div class="options">
+                    <label class="option-label"><input type="radio" name="q3" value="A"> 7 data yang acak (random)</label>
+                    <label class="option-label"><input type="radio" name="q3" value="B"> 7 data tepat di garis rata-rata</label>
+                    <label class="option-label"><input type="radio" name="q3" value="C" data-correct="true"> 7 data berturut-turut mengalami kenaikan</label>
+                    <label class="option-label"><input type="radio" name="q3" value="D"> 3 data di atas dan 4 data di bawah rata-rata</label>
+                </div>
+                <div class="feedback"></div>
+                <div class="review-text"><strong>Pembahasan:</strong> Seven Run Rule: 7 data berturut-turut naik, turun, atau di atas/bawah rata-rata = non-random = out of control.</div>
+            </div>
+
+            <div class="question">
+                <h4><span class="question-number">4</span> Anda punya 450 keluhan. Untuk memprioritaskan masalah mana yang harus diselesaikan dulu (80/20 rule), tools yang paling tepat adalah...</h4>
+                <div class="options">
+                    <label class="option-label"><input type="radio" name="q4" value="A"> Scatter Diagram</label>
+                    <label class="option-label"><input type="radio" name="q4" value="B"> Flowchart</label>
+                    <label class="option-label"><input type="radio" name="q4" value="C" data-correct="true"> Pareto Chart</label>
+                    <label class="option-label"><input type="radio" name="q4" value="D"> Control Chart</label>
+                </div>
+                <div class="feedback"></div>
+                <div class="review-text"><strong>Pembahasan:</strong> Pareto Chart berdasarkan aturan 80/20 — prioritaskan 20% masalah teratas yang menyebabkan 80% keluhan.</div>
+            </div>
+
+            <div class="question">
+                <h4><span class="question-number">5</span> Biaya untuk memperbaiki defect SEBELUM produk sampai ke end user disebut...</h4>
+                <div class="options">
+                    <label class="option-label"><input type="radio" name="q5" value="A"> Prevention Cost</label>
+                    <label class="option-label"><input type="radio" name="q5" value="B"> Appraisal Cost</label>
+                    <label class="option-label"><input type="radio" name="q5" value="C" data-correct="true"> Internal Failure Cost</label>
+                    <label class="option-label"><input type="radio" name="q5" value="D"> External Failure Cost</label>
+                </div>
+                <div class="feedback"></div>
+                <div class="review-text"><strong>Pembahasan:</strong> Internal Failure = defect ditemukan & diperbaiki sebelum sampai ke customer. External Failure = setelah sampai.</div>
+            </div>
+
+            <div class="question">
+                <h4><span class="question-number">6</span> Testing yang menguji fungsionalitas antara modul/kelompok komponen disebut...</h4>
+                <div class="options">
+                    <label class="option-label"><input type="radio" name="q6" value="A"> Unit Testing</label>
+                    <label class="option-label"><input type="radio" name="q6" value="B" data-correct="true"> Integration Testing</label>
+                    <label class="option-label"><input type="radio" name="q6" value="C"> System Testing</label>
+                    <label class="option-label"><input type="radio" name="q6" value="D"> Acceptance Testing</label>
+                </div>
+                <div class="feedback"></div>
+                <div class="review-text"><strong>Pembahasan:</strong> Integration Testing = menguji interaksi dan fungsionalitas antar modul/komponen.</div>
+            </div>
+
+            <div class="question">
+                <h4><span class="question-number">7</span> Rumus Cost Variance (CV) yang benar adalah...</h4>
+                <div class="options">
+                    <label class="option-label"><input type="radio" name="q7" value="A"> AC − EV</label>
+                    <label class="option-label"><input type="radio" name="q7" value="B" data-correct="true"> EV − AC</label>
+                    <label class="option-label"><input type="radio" name="q7" value="C"> PV − EV</label>
+                    <label class="option-label"><input type="radio" name="q7" value="D"> EV − PV</label>
+                </div>
+                <div class="feedback"></div>
+                <div class="review-text"><strong>Pembahasan:</strong> CV = <strong>EV − AC</strong>. Semua rumus EVM dimulai dari EV. Cost pakai AC, Schedule pakai PV.</div>
+            </div>
+
+            <div class="question">
+                <h4><span class="question-number">8</span> Diagram tulang ikan (Fishbone/Ishikawa) digunakan untuk mencari...</h4>
+                <div class="options">
+                    <label class="option-label"><input type="radio" name="q8" value="A"> Korelasi antara dua variabel</label>
+                    <label class="option-label"><input type="radio" name="q8" value="B"> Distribusi frekuensi data</label>
+                    <label class="option-label"><input type="radio" name="q8" value="C" data-correct="true"> Akar penyebab (root cause) masalah</label>
+                    <label class="option-label"><input type="radio" name="q8" value="D"> Stabilitas proses</label>
+                </div>
+                <div class="feedback"></div>
+                <div class="review-text"><strong>Pembahasan:</strong> Fishbone/Ishikawa diagram = Cause-and-Effect diagram untuk mencari root cause masalah.</div>
+            </div>
+
+            <div class="question">
+                <h4><span class="question-number">9</span> Klien secara diam-diam meminta tim developer untuk menambahkan fitur login biometrik tanpa melalui proses Change Control Board (CCB) dan tanpa menambah budget. Kasus ini merupakan contoh dari...</h4>
+                <div class="options">
+                    <label class="option-label"><input type="radio" name="q9" value="A" data-correct="true"> Scope Creep</label>
+                    <label class="option-label"><input type="radio" name="q9" value="B"> Gold Plating</label>
+                    <label class="option-label"><input type="radio" name="q9" value="C"> Fast Tracking</label>
+                    <label class="option-label"><input type="radio" name="q9" value="D"> Progressive Elaboration</label>
+                </div>
+                <div class="feedback"></div>
+                <div class="review-text"><strong>Pembahasan:</strong> Scope Creep terjadi ketika fitur tambahan datang dari klien/luar secara tidak resmi. Jika tambahan fitur berasal dari inisiatif tim proyek sendiri, itu disebut Gold Plating.</div>
+            </div>
+
+            <div class="question">
+                <h4><span class="question-number">10</span> Pada Control Chart, batas toleransi yang ditentukan berdasarkan harapan/kebutuhan pelanggan (Customer) disebut sebagai...</h4>
+                <div class="options">
+                    <label class="option-label"><input type="radio" name="q10" value="A"> Upper Control Limit (UCL)</label>
+                    <label class="option-label"><input type="radio" name="q10" value="B"> Lower Control Limit (LCL)</label>
+                    <label class="option-label"><input type="radio" name="q10" value="C" data-correct="true"> Specification Limits</label>
+                    <label class="option-label"><input type="radio" name="q10" value="D"> Rule of Seven Limit</label>
+                </div>
+                <div class="feedback"></div>
+                <div class="review-text"><strong>Pembahasan:</strong> Specification Limits ditentukan oleh pelanggan. Sedangkan Control Limits (UCL/LCL) ditentukan secara statistik berdasarkan kemampuan proses aktual.</div>
+            </div>
+
+            <div class="question">
+                <h4><span class="question-number">11</span> Data mentah berupa hasil observasi (contoh: "kita telah menyelesaikan 5 fitur dari total 10") yang didapat dari proses Direct and Manage Project Work disebut...</h4>
+                <div class="options">
+                    <label class="option-label"><input type="radio" name="q11" value="A"> Work Performance Reports (WPR)</label>
+                    <label class="option-label"><input type="radio" name="q11" value="B"> Work Performance Information (WPI)</label>
+                    <label class="option-label"><input type="radio" name="q11" value="C" data-correct="true"> Work Performance Data (WPD)</label>
+                    <label class="option-label"><input type="radio" name="q11" value="D"> Earned Value Data (EVD)</label>
+                </div>
+                <div class="feedback"></div>
+                <div class="review-text"><strong>Pembahasan:</strong> Data mentah (raw observations) selalu disebut Work Performance Data (WPD). Setelah dianalisis baru menjadi Information (WPI), lalu dikompilasi jadi Report (WPR).</div>
+            </div>
+
+            <div class="question">
+                <h4><span class="question-number">12</span> Anda adalah PM. Jika Cost Variance (CV) bernilai negatif (-$5,000) dan Schedule Variance (SV) bernilai positif (+$2,000), maka status proyek Anda adalah...</h4>
+                <div class="options">
+                    <label class="option-label"><input type="radio" name="q12" value="A"> Over budget dan Behind schedule</label>
+                    <label class="option-label"><input type="radio" name="q12" value="B" data-correct="true"> Over budget dan Ahead of schedule</label>
+                    <label class="option-label"><input type="radio" name="q12" value="C"> Under budget dan Behind schedule</label>
+                    <label class="option-label"><input type="radio" name="q12" value="D"> Under budget dan Ahead of schedule</label>
+                </div>
+                <div class="feedback"></div>
+                <div class="review-text"><strong>Pembahasan:</strong> CV negatif = Over budget. SV positif = Ahead of schedule. (Ingat: Nilai positif selalu baik, nilai negatif selalu buruk).</div>
+            </div>
+
+            <div class="question">
+                <h4><span class="question-number">13</span> Sistem yang memastikan tim selalu menggunakan spesifikasi produk (versi kode/dokumen) yang paling baru dan sah untuk mencegah bentrok versi disebut...</h4>
+                <div class="options">
+                    <label class="option-label"><input type="radio" name="q13" value="A"> Change Control Board</label>
+                    <label class="option-label"><input type="radio" name="q13" value="B" data-correct="true"> Configuration Management System</label>
+                    <label class="option-label"><input type="radio" name="q13" value="C"> Version Control System</label>
+                    <label class="option-label"><input type="radio" name="q13" value="D"> Quality Assurance System</label>
+                </div>
+                <div class="feedback"></div>
+                <div class="review-text"><strong>Pembahasan:</strong> Configuration Management System adalah sub-sistem untuk mengontrol versi spesifikasi agar tidak ada anggota tim yang bekerja dengan dokumen versi usang.</div>
+            </div>
+
+            <div class="question">
+                <h4><span class="question-number">14</span> Dari grafik Control Chart, jika terdapat 7 titik data berurutan yang semuanya berada di atas garis rata-rata (mean) meskipun masih di bawah UCL, apa yang harus dilakukan?</h4>
+                <div class="options">
+                    <label class="option-label"><input type="radio" name="q14" value="A"> Tidak perlu tindakan karena belum melewati UCL</label>
+                    <label class="option-label"><input type="radio" name="q14" value="B" data-correct="true"> Proses dianggap out of control (Rule of Seven), harus diinvestigasi</label>
+                    <label class="option-label"><input type="radio" name="q14" value="C"> LCL harus dinaikkan</label>
+                    <label class="option-label"><input type="radio" name="q14" value="D"> Produk langsung ditolak oleh customer</label>
+                </div>
+                <div class="feedback"></div>
+                <div class="review-text"><strong>Pembahasan:</strong> Menurut Rule of Seven, 7 titik berurutan di satu sisi mean mengindikasikan adanya penyebab non-acak (assignable cause), sehingga proses dianggap tidak stabil (out of control).</div>
+            </div>
+
+            <div class="question">
+                <h4><span class="question-number">15</span> Anda membutuhkan grafik untuk melihat korelasi atau hubungan antara jumlah jam lembur programmer dengan jumlah bugs yang dihasilkan. Tool apa yang paling tepat?</h4>
+                <div class="options">
+                    <label class="option-label"><input type="radio" name="q15" value="A"> Histogram</label>
+                    <label class="option-label"><input type="radio" name="q15" value="B"> Pareto Chart</label>
+                    <label class="option-label"><input type="radio" name="q15" value="C" data-correct="true"> Scatter Diagram</label>
+                    <label class="option-label"><input type="radio" name="q15" value="D"> Control Chart</label>
+                </div>
+                <div class="feedback"></div>
+                <div class="review-text"><strong>Pembahasan:</strong> Scatter Diagram selalu digunakan untuk melihat hubungan (korelasi) antara 2 variabel (X dan Y).</div>
+            </div>
+
+            <button type="submit" class="btn btn-success" id="submit-btn" style="width:100%;margin-top:1rem;">✅ Cek Jawaban</button>
+            <button type="button" class="btn btn-secondary" id="reset-btn" onclick="resetQuiz(false)" style="display:none;width:100%;justify-content:center;margin-top:.5rem;" >🔄 Ulangi Kuis</button>
+        </form>
+        <div id="result-container" class="result-container">
+            <h3>Skor Anda:</h3>
+            <div class="score-display" id="score">0/15</div>
+            <p id="result-message"></p>
+        </div>
+    </section>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

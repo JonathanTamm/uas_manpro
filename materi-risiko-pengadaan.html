@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi: Risk & Procurement Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="sticky-nav">
+    <div class="nav-links">
+        <a href="index.html">🏠 Home</a>
+        <span class="sep">/</span>
+        <a href="materi-komunikasi-stakeholder.html">← Topik 10A</a>
+        <span class="sep">/</span>
+        <a class="active">Topik 10B</a>
+        <span class="sep">/</span>
+        <a href="materi-executing.html">Topik 11 →</a>
+    </div>
+    <div class="nav-brand">✨ Made by Chill House</div>
+</nav>
+<div class="container">
+    
+
+    <header>
+        <div class="badge">Topik 10B + W11 Studi Kasus</div>
+        <h1>Project Risk & Procurement Management</h1>
+        <p>Mempersiapkan yang tak terduga dan mengelola pengadaan dari pihak eksternal.</p>
+    </header>
+
+    <!-- ===== SECTION 1: RISK MANAGEMENT ===== -->
+    <section class="content-section">
+        <h2>1. Project Risk Management</h2>
+
+        <p>Banyak orang mengira risiko selalu buruk. <strong>Salah!</strong> Risiko adalah <strong>ketidakpastian</strong> (uncertainty) yang bisa berdampak:</p>
+        <ul>
+            <li><strong>Negatif (Threats / Ancaman)</strong> — contoh: server down, developer resign</li>
+            <li><strong>Positif (Opportunities / Peluang)</strong> — contoh: teknologi baru yang mempercepat proyek</li>
+        </ul>
+
+        <h3>1.1. Enam Proses Risk Management (Urutan Wajib Dihapal!)</h3>
+        <ol>
+            <li><strong>Plan Risk Management</strong> — Rencanakan <em>bagaimana</em> Anda akan mengelola risiko (buat methodology, roles, budget untuk risiko).</li>
+            <li><strong>Identify Risks</strong> — Cari tahu risiko apa saja yang mungkin terjadi. Catat dalam <strong>Risk Register</strong>.</li>
+            <li><strong>Perform Qualitative Risk Analysis</strong> — Prioritaskan risiko secara <em>kualitatif</em> (estimasi/perasaan) berdasarkan <strong>Probability</strong> dan <strong>Impact</strong>.</li>
+            <li><strong>Perform Quantitative Risk Analysis</strong> — Analisis risiko secara <em>kuantitatif</em> (angka/uang pasti) menggunakan EMV, Monte Carlo, Sensitivity Analysis.</li>
+            <li><strong>Plan Risk Responses</strong> — Siapkan strategi respon (penawar) untuk setiap risiko.</li>
+            <li><strong>Implement Risk Responses</strong> + <strong>Monitor Risks</strong> — Jalankan respon dan pantau terus-menerus.</li>
+        </ol>
+
+        <div class="warning-box">
+            <strong>⚠️ Jebakan Ujian:</strong> Anda <strong>TIDAK BISA</strong> langsung <em>Identify Risks</em> sebelum <em>Plan Risk Management</em>. Urutan harus "Plan dulu, baru Identify". Jika ada soal yang mengatakan sebaliknya, itu <strong>SALAH</strong>.
+        </div>
+
+        <h3>1.2. Risk Breakdown Structure (RBS) & Kategori Risiko</h3>
+        <p>Dalam <em>Plan Risk Management</em>, kita membuat RBS untuk mengkategorikan risiko, biasanya meliputi:</p>
+        <ul>
+            <li><strong>Technical Risks:</strong> Masalah teknologi, kualitas, performa, atau requirement yang tidak jelas.</li>
+            <li><strong>External Risks:</strong> Perubahan regulasi pemerintah, cuaca, supplier, atau kondisi pasar.</li>
+            <li><strong>Organizational Risks:</strong> Kurangnya dana, bentrok prioritas antar proyek, kekurangan sumber daya internal.</li>
+            <li><strong>Project Management Risks:</strong> Estimasi waktu/biaya yang salah, alokasi resource yang buruk, metodologi yang tidak tepat.</li>
+        </ul>
+
+        <h3>1.3. Tools untuk Identifikasi Risiko & Risk Register</h3>
+        <p>Setelah plan dibuat, kita melakukan <em>Identify Risks</em> dengan menggunakan:</p>
+        <ul>
+            <li><strong>Brainstorming</strong> — Diskusi bebas untuk mengumpulkan ide risiko sebanyak mungkin.</li>
+            <li><strong>Delphi Technique</strong> — Kuesioner anonim ke para ahli, dikumpulkan dan diiterasi sampai konsensus.</li>
+            <li><strong>Interviewing</strong> — Wawancara dengan ahli atau stakeholder berpengalaman.</li>
+            <li><strong>SWOT Analysis</strong> — Strengths, Weaknesses, Opportunities, Threats.</li>
+            <li><strong>Root Cause Analysis</strong> — Mencari akar penyebab risiko.</li>
+            <li><strong>Checklist Analysis</strong> — Menggunakan daftar risiko dari proyek sebelumnya.</li>
+        </ul>
+
+        <div class="warning-box">
+            <strong>⚠️ Penting:</strong> <strong>Monte Carlo Simulation</strong> BUKAN tool identifikasi risiko! Monte Carlo digunakan di <strong>Quantitative Risk Analysis</strong> untuk simulasi probabilistik.
+        </div>
+        
+        <p>Output utama dari proses ini adalah <strong>Risk Register</strong>, yang berisi:</p>
+        <ul>
+            <li>Daftar risiko yang teridentifikasi beserta deskripsinya.</li>
+            <li>Akar penyebab (root cause) dari risiko tersebut.</li>
+            <li>Daftar respon risiko potensial (opsional di tahap ini).</li>
+            <li>Risk Owner (orang yang akan memantau risiko ini ke depannya).</li>
+        </ul>
+
+        <h3>1.4. Qualitative Risk Analysis</h3>
+        <p>Menggunakan estimasi subjektif untuk memprioritaskan risiko:</p>
+        <ul>
+            <li><strong>Probability and Impact Matrix</strong> — Matriks yang memplotkan Probability (Low/Medium/High) vs Impact (Low/Medium/High). Risiko dengan Prob tinggi + Impact tinggi = prioritas utama.</li>
+            <li><strong>Top Ten Risk Item Tracking</strong> — Daftar 10 risiko teratas yang harus dipantau setiap periode.</li>
+            <li><strong>Risk Urgency Assessment</strong> — Menilai seberapa mendesak risiko tersebut harus ditangani.</li>
+        </ul>
+
+        <h3>1.5. Quantitative Risk Analysis</h3>
+        <p>Menggunakan angka dan perhitungan pasti:</p>
+        <ul>
+            <li><strong>Expected Monetary Value (EMV)</strong> — Nilai uang yang diharapkan dari sebuah keputusan.</li>
+            <li><strong>Monte Carlo Simulation</strong> — Simulasi ribuan skenario menggunakan komputer untuk melihat probabilitas keberhasilan.</li>
+            <li><strong>Sensitivity Analysis (Tornado Diagram)</strong> — Menunjukkan variabel mana yang paling berpengaruh terhadap hasil proyek.</li>
+            <li><strong>Decision Tree Analysis</strong> — Diagram bercabang untuk memilih keputusan terbaik dari beberapa opsi saat ada ketidakpastian.</li>
+        </ul>
+
+        <h4>Rumus EMV (Expected Monetary Value) & Decision Tree</h4>
+        <div class="formula">
+            <span class="label">EMV</span> = Σ (Probabilitas × Dampak dalam Rupiah/Dollar)<br><br>
+            Untuk <em>Decision Tree</em>:<br>
+            - Hitung EMV dari setiap ujung cabang (Probabilitas × Dampak)<br>
+            - Tambahkan biaya/investasi awal di cabang tersebut<br>
+            - <strong>Pilih opsi/cabang yang menghasilkan nilai EMV TERTINGGI (paling positif / paling menguntungkan).</strong>
+        </div>
+
+        <div class="example-box">
+            <h4>📝 Studi Kasus Detail: SIMRS (Sistem Informasi Manajemen Rumah Sakit)</h4>
+            <p><strong>Latar Belakang:</strong> Rumah sakit menganggarkan <strong>Rp 2,4 Miliar</strong> untuk proyek SIMRS dalam waktu 8 bulan.</p>
+            <p>Tim mengidentifikasi 5 risiko utama dengan perhitungan EMV:</p>
+            <ol>
+                <li>Penolakan staf medis (Prob: 30%, Dampak: -Rp 150 jt) → EMV: <strong>-Rp 45 jt</strong></li>
+                <li>Kegagalan integrasi alat lab (Prob: 40%, Dampak: -Rp 200 jt) → EMV: <strong>-Rp 80 jt</strong></li>
+                <li>Kebocoran data pasien (Prob: 15%, Dampak: -Rp 500 jt) → EMV: <strong>-Rp 75 jt</strong></li>
+                <li>Keterlambatan vendor (Prob: 25%, Dampak: -Rp 100 jt) → EMV: <strong>-Rp 25 jt</strong></li>
+                <li>Undang-undang privasi data baru (Prob: 10%, Dampak: -Rp 300 jt) → EMV: <strong>-Rp 30 jt</strong></li>
+            </ol>
+            <p><strong>Total EMV Risiko: -Rp 255 Juta</strong>. Artinya, PM wajib menyiapkan dana cadangan minimal Rp 255 juta (Contingency Reserve) agar proyek aman jika risiko terjadi.</p>
+        </div>
+
+        <div class="example-box">
+            <h4>📝 Studi Kasus Detail: ERP Odoo PT MJI</h4>
+            <p>Implementasi Odoo di PT MJI mengalami kegagalan karena <strong>Risk Management yang buruk</strong>. Kategori risiko yang terjadi:</p>
+            <ul>
+                <li><strong>Organizational Risk:</strong> Kurangnya dukungan manajemen puncak (manajemen melepas tangan sepenuhnya ke konsultan).</li>
+                <li><strong>Technical Risk:</strong> Kustomisasi sistem berlebihan yang membuat modul Odoo tidak stabil.</li>
+                <li><strong>PM Risk:</strong> Kegagalan komunikasi (tidak ada sosialisasi ke user di pabrik, sehingga user menolak pakai sistem baru).</li>
+            </ul>
+            <p><strong>Pelajaran (Lesson Learned):</strong> <em>User acceptance</em> (penerimaan pengguna) dan dukungan manajemen sangat krusial. Sistem sebagus apa pun akan gagal jika ditolak oleh penggunanya.</p>
+        </div>
+
+        <h3>1.6. Strategi Respon Risiko</h3>
+
+        <h4>A. Respon untuk Risiko NEGATIF (Ancaman):</h4>
+        <table>
+            <tr><th>Strategi</th><th>Penjelasan</th><th>Contoh</th></tr>
+            <tr><td><strong>Avoidance</strong></td><td>Menghindari risiko sama sekali dengan mengubah rencana</td><td>Tidak memakai teknologi AI yang belum dipahami tim</td></tr>
+            <tr><td><strong>Transference</strong></td><td>Memindahkan risiko ke pihak ke-3</td><td>Beli asuransi, outsource ke vendor</td></tr>
+            <tr><td><strong>Mitigation</strong></td><td>Mengurangi probabilitas dan/atau dampak risiko</td><td>Pasang firewall, training tim, backup data</td></tr>
+            <tr><td><strong>Acceptance</strong></td><td>Pasrah menerima jika terjadi (karena dampak kecil atau biaya respon terlalu mahal)</td><td>Menyiapkan contingency fund</td></tr>
+        </table>
+
+        <div class="mnemonic-box">
+            <h4>🧠 Hapal: "ATMA" untuk Risiko Negatif</h4>
+            <p><strong>A</strong>voidance, <strong>T</strong>ransference, <strong>M</strong>itigation, <strong>A</strong>cceptance</p>
+        </div>
+
+        <h4>B. Respon untuk Risiko POSITIF (Peluang):</h4>
+        <table>
+            <tr><th>Strategi</th><th>Penjelasan</th><th>Contoh</th></tr>
+            <tr><td><strong>Exploitation</strong></td><td>Lakukan segalanya agar peluang PASTI terjadi</td><td>Kirim tim terbaik ke proyek potensial</td></tr>
+            <tr><td><strong>Sharing</strong></td><td>Berbagi peluang dengan partner</td><td>Joint venture, partnership</td></tr>
+            <tr><td><strong>Enhancement</strong></td><td>Tingkatkan probabilitas/dampak peluang</td><td>Tambah budget marketing agar lebih banyak klien</td></tr>
+            <tr><td><strong>Acceptance</strong></td><td>Terima peluang jika datang, tanpa usaha ekstra</td><td>Tidak ada aksi khusus</td></tr>
+        </table>
+
+        <div class="mnemonic-box">
+            <h4>🧠 Hapal: "ESEA" untuk Risiko Positif</h4>
+            <p><strong>E</strong>xploitation, <strong>S</strong>haring, <strong>E</strong>nhancement, <strong>A</strong>cceptance</p>
+        </div>
+
+        <h3>1.6. Istilah Penting Lainnya</h3>
+        <ul>
+            <li><strong>Residual Risk</strong> — Risiko yang <em>masih tersisa</em> setelah respon risiko diimplementasikan.</li>
+            <li><strong>Secondary Risk</strong> — Risiko baru yang <em>muncul akibat</em> respon risiko (misal: vendor yang kita outsource ternyata bermasalah).</li>
+            <li><strong>Risk Owner</strong> — Orang yang bertanggung jawab memantau dan mengelola risiko tertentu.</li>
+            <li><strong>Contingency Reserve</strong> — Dana cadangan untuk risiko yang sudah teridentifikasi (known risks).</li>
+            <li><strong>Management Reserve</strong> — Dana cadangan untuk risiko yang belum teridentifikasi (unknown risks).</li>
+        </ul>
+    </section>
+
+    <!-- ===== SECTION 2: PROCUREMENT MANAGEMENT ===== -->
+    <section class="content-section">
+        <h2>2. Project Procurement Management</h2>
+
+        <p>Pengadaan (Procurement) = proses memperoleh barang atau jasa dari pihak eksternal (vendor/supplier). Prosesnya mencakup: <strong>Plan Procurement → Conduct Procurements → Control Procurements → Close Procurements</strong>.</p>
+
+        <h3>2.1. Make-or-Buy Analysis</h3>
+        <p>Langkah pertama: Apakah kita <strong>buat sendiri (Make)</strong> atau <strong>beli/outsource (Buy)</strong>?</p>
+
+        <table>
+            <tr><th>Pertimbangan Make (In-house)</th><th>Pertimbangan Buy (Outsource)</th></tr>
+            <tr><td>Tim internal punya keahlian</td><td>Tim internal tidak kompeten di bidang ini</td></tr>
+            <tr><td>Kontrol penuh terhadap kualitas</td><td>Vendor punya spesialisasi lebih baik</td></tr>
+            <tr><td>IP (Intellectual Property) tetap di perusahaan</td><td>Lebih cepat dan murah</td></tr>
+            <tr><td>Risiko vendor bisa dihindari</td><td>Fokus ke core business</td></tr>
+        </table>
+
+        <div class="example-box">
+            <h4>📝 Studi Kasus (W11): Pembuatan Aplikasi Mobile Banking Bank NDB</h4>
+            <p>Bank NDB ingin membuat aplikasi Mobile Banking dengan integrasi e-wallet, biometrik, dan AI chatbot. Setelah melakukan Make-or-Buy Analysis, mereka memutuskan <strong>Buy (Outsource)</strong>. Alasan utamanya:</p>
+            <ul>
+                <li>Tim IT internal sibuk memelihara sistem inti.</li>
+                <li>Bank tidak punya spesialisasi di UI/UX mobile dan integrasi biometrik modern.</li>
+                <li><em>Time-to-market</em>: Jika outsource, vendor yang sudah spesialis bisa menyelesaikan jauh lebih cepat dibandingkan membangun tim dari nol.</li>
+            </ul>
+        </div>
+
+        <h3>2.2. Conduct Procurements & Negosiasi Pengadaan</h3>
+        <p>Proses ini (berada di fase Executing) adalah saat Buyer menerima proposal, mengevaluasinya, melakukan negosiasi, dan memberikan kontrak (award contract) kepada vendor terpilih.</p>
+        <ul>
+            <li><strong>Tujuan Negosiasi:</strong> Mencapai kesepakatan yang <strong>adil dan wajar (fair and reasonable price)</strong> bagi kedua belah pihak. Tujuan utamanya <em>bukan</em> untuk memeras vendor agar memberikan harga semurah mungkin hingga mereka rugi (karena jika vendor rugi, proyek Anda yang terancam gagal/ditinggalkan!).</li>
+            <li>Negosiasi biasanya dipimpin oleh <strong>Procurement Manager</strong> atau staf kontrak (PM hadir untuk membantu aspek teknis).</li>
+        </ul>
+
+        <h3>2.3. Dokumen Pengadaan</h3>
+        <table>
+            <tr><th>Dokumen dari Buyer</th><th>Isinya</th><th>Dibalas Seller dengan</th></tr>
+            <tr><td><strong>RFP (Request for Proposal)</strong></td><td>Meminta vendor memberikan <em>solusi/ide/pendekatan</em> teknis beserta harganya</td><td><strong>Proposal</strong></td></tr>
+            <tr><td><strong>RFQ (Request for Quotation)</strong></td><td>Meminta vendor memberikan <em>harga/penawaran</em> standar untuk item yang sudah jelas spesifikasinya</td><td><strong>Bid / Quote</strong></td></tr>
+            <tr><td><strong>IFB (Invitation for Bid)</strong></td><td>Undangan resmi untuk mengajukan penawaran</td><td><strong>Bid</strong></td></tr>
+        </table>
+
+        <div class="warning-box">
+            <strong>⚠️ Jebakan Ujian:</strong> RFQ dibalas dengan <strong>Bid/Quote</strong>, <strong>BUKAN</strong> Proposal! Jika ada soal yang bilang "RFQ dibalas dengan Proposal", itu <strong>SALAH</strong>.
+        </div>
+
+        <h3>2.4. Jenis-Jenis Kontrak Pengadaan</h3>
+
+        <h4>A. Fixed-Price Contracts (Harga Tetap)</h4>
+        <ul>
+            <li><strong>Firm Fixed Price (FFP)</strong> — Harga sudah dipatok mati. Berapapun biaya aktual vendor, harga tetap. <strong>Risiko TERTINGGI bagi Seller</strong> (vendor menanggung semua overrun). <strong>Risiko TERENDAH bagi Buyer</strong>.</li>
+            <li><strong>Fixed Price Incentive Fee (FPIF)</strong> — Harga tetap dengan insentif jika vendor mencapai target tertentu.</li>
+            <li><strong>Fixed Price with Economic Price Adjustment (FP-EPA)</strong> — Harga tetap dengan penyesuaian inflasi.</li>
+        </ul>
+
+        <h4>B. Cost-Reimbursable Contracts (Biaya Diganti)</h4>
+        <p>Buyer mengganti seluruh biaya aktual vendor + fee. <strong>Risiko lebih besar bagi Buyer</strong>.</p>
+        <ul>
+            <li><strong>Cost Plus Fixed Fee (CPFF)</strong> — Biaya aktual + fee tetap. Fee tidak berubah meskipun biaya membengkak.</li>
+            <li><strong>Cost Plus Incentive Fee (CPIF)</strong> — Biaya aktual + fee + insentif berdasarkan performa. Ada pembagian cost overrun/underrun (Buyer share vs Seller share).</li>
+            <li><strong>Cost Plus Percentage of Cost (CPPC)</strong> — Biaya aktual + persentase dari biaya sebagai fee. <strong>RISIKO TERTINGGI BAGI BUYER</strong> karena semakin boros vendor, semakin besar fee yang harus dibayar buyer!</li>
+            <li><strong>Cost Plus Award Fee (CPAF)</strong> — Biaya aktual + bonus berdasarkan evaluasi subjektif buyer.</li>
+        </ul>
+
+        <h4>C. Time and Material (T&M)</h4>
+        <p>Campuran: pembayaran berdasarkan waktu (rate per jam) + material. Cocok jika scope belum jelas (contoh: sewa konsultan).</p>
+
+        <div class="mnemonic-box">
+            <h4>🧠 Siapa yang Menanggung Risiko?</h4>
+            <p><strong>Fixed-Price</strong> → Risiko di <strong>Seller</strong> (karena harga sudah pasti, kalau membengkak vendor yang rugi)</p>
+            <p><strong>Cost-Reimbursable</strong> → Risiko di <strong>Buyer</strong> (karena buyer harus ganti berapapun biaya aktualnya)</p>
+            <p>Dari Cost-Reimbursable, urutan risiko Buyer (tertinggi ke terendah): <strong>CPPC > CPIF > CPFF > CPAF</strong></p>
+        </div>
+
+        <h3>2.5. Rumus Kontrak CPIF</h3>
+        <div class="formula">
+            <span class="label">Total Bayar CPIF</span> = Actual Cost + Target Fee + Seller Share × (Target Cost − Actual Cost)<br><br>
+            <em>Jika hasil > Ceiling Price, maka Buyer hanya bayar sebesar Ceiling Price.</em><br>
+            <em>Jika hasil < Floor Price, maka Buyer bayar sebesar Floor Price.</em>
+        </div>
+
+        <div class="example-box">
+            <h4>📝 Contoh Soal Hitungan CPIF (dari UAS MANPRO):</h4>
+            <p>Target Cost = 300 jt, Target Fee = 50 jt, Ceiling Price = 350 jt, Buyer Share = 80% (0.8), Seller Share = 20% (0.2). Actual Cost = 350 jt.</p>
+            <p><strong>Jawab:</strong></p>
+            <p>Total = 350 + 50 + 0.2 × (300 − 350) = 350 + 50 + 0.2×(−50) = 350 + 50 − 10 = <strong>390 jt</strong></p>
+            <p>Tapi 390 jt > Ceiling Price (350 jt), maka Buyer hanya membayar maksimal <strong>350 jt</strong> (ceiling price).</p>
+        </div>
+
+        <h3>2.6. Point of Total Assumption (PTA)</h3>
+        <div class="formula">
+            <span class="label">PTA</span> = Target Cost + (Ceiling Price − Target Price) / Buyer Share Ratio
+        </div>
+        <p>PTA adalah titik di mana total biaya aktual melebihi batas, dan seller menanggung semua kerugian di atas ceiling price. Digunakan di kontrak <strong>Fixed Price Incentive Fee (FPIF)</strong>.</p>
+
+        <h3>2.7. Pemilihan Vendor</h3>
+        <ul>
+            <li><strong>Weighted Scoring Model</strong> — Memberikan bobot pada kriteria seleksi (harga, pengalaman, kualitas) lalu menykornya. Vendor dengan skor tertinggi yang dipilih.</li>
+            <li><strong>SOW (Statement of Work)</strong> — Dokumen yang menjelaskan secara rinci pekerjaan yang harus dilakukan vendor.</li>
+        </ul>
+    </section>
+
+    <!-- ========== POIN PENTING & TIPS MENGHAFAL ========== -->
+    <section style="margin-top: 3rem;">
+        <div class="summary-box" style="background: rgba(16, 185, 129, 0.05); border: 1px solid rgba(16, 185, 129, 0.2); border-radius: 10px; padding: 1.5rem; margin-bottom: 1.5rem;">
+            <h3 style="color: var(--accent); margin-top: 0; display: flex; align-items: center; gap: 10px;">📌 Poin-Poin Penting (WAJIB DIHAPAL)</h3>
+            <h4 style="color: #10b981; margin-bottom: 1rem;">✅ Ringkasan Kunci untuk UAS</h4>
+            <ol style="color: var(--text-light); padding-left: 1.5rem; line-height: 1.8;">
+                <li><strong>Risk Register</strong> adalah output utama dari Identify Risks yang memuat daftar risiko teridentifikasi, root cause, dan risk owner.</li>
+                <li><strong>Qualitative vs Quantitative</strong>: Qualitative menggunakan matriks subjektif (Probabilitas x Dampak), Quantitative menggunakan simulasi angka numerik (Monte Carlo, EMV).</li>
+                <li><strong>Strategi Risiko Negatif</strong>: Escalate, Avoid (hindari), Transfer (pindahkan, misal: asuransi), Mitigate (kurangi prob/dampak), Accept (terima).</li>
+                <li><strong>Jenis Kontrak Eksternal</strong>: FFP (Firm Fixed Price) risiko ada di Seller. CPPC (Cost Plus Percentage of Cost) risiko sangat tinggi bagi Buyer.</li>
+                <li><strong>Rumus PTA (Point of Total Assumption)</strong> = <code>((Ceiling Price - Target Price) / Buyer's Share Ratio) + Target Cost</code>.</li>
+                <li><strong>Residual vs Secondary Risk</strong>: Residual (risiko sisa setelah respon), Secondary (risiko baru yang muncul karena respon).</li>
+            </ol>
+        </div>
+
+        <div class="mnemonic-box" style="background: linear-gradient(145deg, rgba(30,30,40,1) 0%, rgba(20,20,25,1) 100%); border: 1px solid rgba(255, 165, 0, 0.2); border-radius: 10px; padding: 1.5rem; margin-bottom: 3rem;">
+            <h3 style="color: #FFA500; margin-top: 0; display: flex; align-items: center; gap: 10px;">🧠 TIPS MENGHAFAL — Risiko & Pengadaan</h3>
+            <ol style="color: var(--text-light); padding-left: 1.5rem; line-height: 1.8;">
+                <li><strong>"E-A-T-M-A"</strong> &rarr; Escalate, Avoid, Transfer, Mitigate, Accept. Strategi untuk risiko ancaman (negatif).</li>
+                <li><strong>"E-E-S-E-A"</strong> &rarr; Escalate, Exploit, Share, Enhance, Accept. Strategi untuk peluang (positif). Ingat, Exploit = Pastikan peluang terjadi.</li>
+                <li><strong>"Buyer benci CPPC, Seller benci FFP"</strong> &rarr; CPPC sangat boros bagi buyer karena semakin boros seller, semakin besar feenya. FFP berisiko membuat seller rugi jika biaya bengkak.</li>
+                <li><strong>"C-T / Share + T"</strong> &rarr; Rumus cepat menghafal PTA: (Ceiling - Target Price) / Buyer Share Ratio + Target Cost.</li>
+                <li><strong>"Monte Carlo = Komputer Acak"</strong> &rarr; Jika disoal ada kata "ribuan simulasi", "komputer", "statistik distribusi", jawabannya pasti Monte Carlo.</li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- ========== QUIZ SECTION ========== -->
+    <section class="quiz-container" id="quiz-section">
+        <h2>📝 Latihan Soal: Risk & Procurement</h2>
+        <form id="quiz-form">
+
+            <div class="question">
+                <h4><span class="question-number">1</span> Urutan yang BENAR dalam proses Risk Management adalah...</h4>
+                <div class="options">
+                    <label class="option-label"><input type="radio" name="q1" value="A"> Identify Risks → Plan Risk Management → Qualitative Analysis</label>
+                    <label class="option-label"><input type="radio" name="q1" value="B" data-correct="true"> Plan Risk Management → Identify Risks → Qualitative Analysis → Quantitative Analysis</label>
+                    <label class="option-label"><input type="radio" name="q1" value="C"> Qualitative Analysis → Identify Risks → Plan Risk Responses</label>
+                    <label class="option-label"><input type="radio" name="q1" value="D"> Plan Risk Responses → Identify Risks → Quantitative Analysis</label>
+                </div>
+                <div class="feedback"></div>
+                <div class="review-text"><strong>Pembahasan:</strong> Urutan wajib: Plan → Identify → Qualitative → Quantitative → Plan Responses → Implement & Monitor. "Plan" selalu dulu!</div>
+            </div>
+
+            <div class="question">
+                <h4><span class="question-number">2</span> Universitas X memutuskan untuk TIDAK menggunakan teknologi AI yang belum dipahami tim, dan beralih ke teknologi tradisional. Strategi respon risiko negatif ini disebut...</h4>
+                <div class="options">
+                    <label class="option-label"><input type="radio" name="q2" value="A" data-correct="true"> Avoidance</label>
+                    <label class="option-label"><input type="radio" name="q2" value="B"> Mitigation</label>
+                    <label class="option-label"><input type="radio" name="q2" value="C"> Transference</label>
+                    <label class="option-label"><input type="radio" name="q2" value="D"> Acceptance</label>
+                </div>
+                <div class="feedback"></div>
+                <div class="review-text"><strong>Pembahasan:</strong> Menghilangkan akar penyebab risiko (mengganti/tidak memakai teknologi tersebut) = <strong>Avoidance</strong>.</div>
+            </div>
+
+            <div class="question">
+                <h4><span class="question-number">3</span> Kontrak jenis apakah yang memberikan RISIKO TERTINGGI bagi Buyer?</h4>
+                <div class="options">
+                    <label class="option-label"><input type="radio" name="q3" value="A"> Firm Fixed Price (FFP)</label>
+                    <label class="option-label"><input type="radio" name="q3" value="B"> Cost Plus Fixed Fee (CPFF)</label>
+                    <label class="option-label"><input type="radio" name="q3" value="C" data-correct="true"> Cost Plus Percentage of Cost (CPPC)</label>
+                    <label class="option-label"><input type="radio" name="q3" value="D"> Time and Material (T&M)</label>
+                </div>
+                <div class="feedback"></div>
+                <div class="review-text"><strong>Pembahasan:</strong> CPPC = semakin besar biaya vendor, semakin besar persentase fee yang harus dibayar buyer. Tidak ada insentif efisiensi. Risiko tertinggi bagi buyer!</div>
+            </div>
+
+            <div class="question">
+                <h4><span class="question-number">4</span> Buyer mengirimkan RFQ ke beberapa vendor. Vendor membalas dengan...</h4>
+                <div class="options">
+                    <label class="option-label"><input type="radio" name="q4" value="A"> Proposal</label>
+                    <label class="option-label"><input type="radio" name="q4" value="B" data-correct="true"> Bid / Quote</label>
+                    <label class="option-label"><input type="radio" name="q4" value="C"> Statement of Work</label>
+                    <label class="option-label"><input type="radio" name="q4" value="D"> Project Charter</label>
+                </div>
+                <div class="feedback"></div>
+                <div class="review-text"><strong>Pembahasan:</strong> RFQ (Request for Quotation) dibalas dengan <strong>Bid/Quote</strong> (penawaran harga). RFP yang dibalas dengan Proposal.</div>
+            </div>
+
+            <div class="question">
+                <h4><span class="question-number">5</span> Risiko yang MASIH TERSISA setelah respon risiko diimplementasikan disebut...</h4>
+                <div class="options">
+                    <label class="option-label"><input type="radio" name="q5" value="A"> Secondary Risk</label>
+                    <label class="option-label"><input type="radio" name="q5" value="B" data-correct="true"> Residual Risk</label>
+                    <label class="option-label"><input type="radio" name="q5" value="C"> Contingency Risk</label>
+                    <label class="option-label"><input type="radio" name="q5" value="D"> Unknown Risk</label>
+                </div>
+                <div class="feedback"></div>
+                <div class="review-text"><strong>Pembahasan:</strong> <strong>Residual Risk</strong> = risiko sisa. <strong>Secondary Risk</strong> = risiko baru yang muncul karena respon risiko.</div>
+            </div>
+
+            <div class="question">
+                <h4><span class="question-number">6</span> Teknik Brainstorming, SWOT, Delphi, dan Interview digunakan untuk proses...</h4>
+                <div class="options">
+                    <label class="option-label"><input type="radio" name="q6" value="A"> Quantitative Risk Analysis</label>
+                    <label class="option-label"><input type="radio" name="q6" value="B"> Plan Risk Responses</label>
+                    <label class="option-label"><input type="radio" name="q6" value="C" data-correct="true"> Identify Risks</label>
+                    <label class="option-label"><input type="radio" name="q6" value="D"> Monitor Risks</label>
+                </div>
+                <div class="feedback"></div>
+                <div class="review-text"><strong>Pembahasan:</strong> Brainstorming, SWOT, Delphi, Interviewing = tools untuk <strong>Identify Risks</strong>. Monte Carlo baru dipakai di Quantitative Analysis.</div>
+            </div>
+
+            <div class="question">
+                <h4><span class="question-number">7</span> Kontrak jenis apa yang memberikan RISIKO TERTINGGI bagi Seller (Vendor)?</h4>
+                <div class="options">
+                    <label class="option-label"><input type="radio" name="q7" value="A" data-correct="true"> Firm Fixed Price (FFP)</label>
+                    <label class="option-label"><input type="radio" name="q7" value="B"> CPPC</label>
+                    <label class="option-label"><input type="radio" name="q7" value="C"> CPIF</label>
+                    <label class="option-label"><input type="radio" name="q7" value="D"> T&M</label>
+                </div>
+                <div class="feedback"></div>
+                <div class="review-text"><strong>Pembahasan:</strong> FFP = harga sudah pasti dipatok. Jika biaya aktual membengkak, <strong>seller yang merugi</strong> karena buyer hanya bayar sesuai kontrak.</div>
+            </div>
+
+            <div class="question">
+                <h4><span class="question-number">8</span> Strategi respon risiko positif yang berarti "berbagi peluang dengan pihak lain" disebut...</h4>
+                <div class="options">
+                    <label class="option-label"><input type="radio" name="q8" value="A"> Exploitation</label>
+                    <label class="option-label"><input type="radio" name="q8" value="B" data-correct="true"> Sharing</label>
+                    <label class="option-label"><input type="radio" name="q8" value="C"> Enhancement</label>
+                    <label class="option-label"><input type="radio" name="q8" value="D"> Acceptance</label>
+                </div>
+                <div class="feedback"></div>
+                <div class="review-text"><strong>Pembahasan:</strong> <strong>Sharing</strong> = berbagi peluang (contoh: joint venture, partnership).</div>
+            </div>
+
+            <div class="question">
+                <h4><span class="question-number">9</span> Anda menggunakan simulasi berbasis komputer yang menghitung ribuan skenario probabilitas proyek secara acak. Tool apa yang Anda gunakan?</h4>
+                <div class="options">
+                    <label class="option-label"><input type="radio" name="q9" value="A"> Decision Tree</label>
+                    <label class="option-label"><input type="radio" name="q9" value="B" data-correct="true"> Monte Carlo Simulation</label>
+                    <label class="option-label"><input type="radio" name="q9" value="C"> Sensitivity Analysis</label>
+                    <label class="option-label"><input type="radio" name="q9" value="D"> Probability and Impact Matrix</label>
+                </div>
+                <div class="feedback"></div>
+                <div class="review-text"><strong>Pembahasan:</strong> Monte Carlo Simulation menggunakan algoritma komputer untuk menyimulasikan ribuan probabilitas dan dampaknya secara statistik.</div>
+            </div>
+
+            <div class="question">
+                <h4><span class="question-number">10</span> Jika ada risiko bahwa supplier terlambat mengirim bahan (External Risk), dan Anda memutuskan untuk mencari supplier kedua sebagai cadangan. Ini adalah strategi...</h4>
+                <div class="options">
+                    <label class="option-label"><input type="radio" name="q10" value="A"> Avoidance</label>
+                    <label class="option-label"><input type="radio" name="q10" value="B" data-correct="true"> Mitigation</label>
+                    <label class="option-label"><input type="radio" name="q10" value="C"> Transference</label>
+                    <label class="option-label"><input type="radio" name="q10" value="D"> Acceptance</label>
+                </div>
+                <div class="feedback"></div>
+                <div class="review-text"><strong>Pembahasan:</strong> Mencari supplier cadangan tidak menghilangkan risiko sepenuhnya, tapi MENGURANGI probabilitas / dampak jika supplier pertama gagal (Mitigasi).</div>
+            </div>
+
+            <div class="question">
+                <h4><span class="question-number">11</span> Dokumen utama yang dihasilkan dari proses Identify Risks yang memuat daftar risiko teridentifikasi, risk owner, dan root cause disebut...</h4>
+                <div class="options">
+                    <label class="option-label"><input type="radio" name="q11" value="A" data-correct="true"> Risk Register</label>
+                    <label class="option-label"><input type="radio" name="q11" value="B"> Risk Management Plan</label>
+                    <label class="option-label"><input type="radio" name="q11" value="C"> Risk Breakdown Structure</label>
+                    <label class="option-label"><input type="radio" name="q11" value="D"> Issue Log</label>
+                </div>
+                <div class="feedback"></div>
+                <div class="review-text"><strong>Pembahasan:</strong> Risk Register adalah satu-satunya dokumen utama yang secara spesifik mencatat daftar identifikasi risiko individu, owner, dan akar masalahnya.</div>
+            </div>
+
+            <div class="question">
+                <h4><span class="question-number">12</span> Dalam kontrak Cost Plus Incentive Fee (CPIF), Target Cost = $100K, Target Fee = $10K, Share Ratio (Buyer:Seller) = 80:20. Jika Actual Cost ternyata $90K, berapakah Total Fee yang didapat Seller?</h4>
+                <div class="options">
+                    <label class="option-label"><input type="radio" name="q12" value="A"> $10,000</label>
+                    <label class="option-label"><input type="radio" name="q12" value="B"> $8,000</label>
+                    <label class="option-label"><input type="radio" name="q12" value="C" data-correct="true"> $12,000</label>
+                    <label class="option-label"><input type="radio" name="q12" value="D"> $90,000</label>
+                </div>
+                <div class="feedback"></div>
+                <div class="review-text"><strong>Pembahasan:</strong> Penghematan (Underrun) = 100K - 90K = 10K. Porsi seller = 20% x 10K = 2K. Total Fee = Target Fee (10K) + Insentif (2K) = $12,000.</div>
+            </div>
+
+            <div class="question">
+                <h4><span class="question-number">13</span> Titik batas di mana sebuah kontrak Fixed Price Incentive Fee (FPIF) mewajibkan pihak Penjual (Seller) untuk menanggung SELURUH sisa biaya yang membengkak (100% loss) disebut...</h4>
+                <div class="options">
+                    <label class="option-label"><input type="radio" name="q13" value="A"> Target Cost</label>
+                    <label class="option-label"><input type="radio" name="q13" value="B"> Ceiling Price</label>
+                    <label class="option-label"><input type="radio" name="q13" value="C" data-correct="true"> Point of Total Assumption (PTA)</label>
+                    <label class="option-label"><input type="radio" name="q13" value="D"> Fixed Fee Limit</label>
+                </div>
+                <div class="feedback"></div>
+                <div class="review-text"><strong>Pembahasan:</strong> Point of Total Assumption (PTA) adalah titik di mana seller mulai rugi murni karena budget sudah sangat membengkak dan mencapai ceiling limit.</div>
+            </div>
+
+            <div class="question">
+                <h4><span class="question-number">14</span> Rumah sakit menganggarkan Rp 2,4M untuk SIMRS. Risiko kebocoran data memiliki probabilitas 15% dengan dampak Rp 500 Juta. Berapakah nilai Expected Monetary Value (EMV) nya?</h4>
+                <div class="options">
+                    <label class="option-label"><input type="radio" name="q14" value="A"> -Rp 500 Juta</label>
+                    <label class="option-label"><input type="radio" name="q14" value="B" data-correct="true"> -Rp 75 Juta</label>
+                    <label class="option-label"><input type="radio" name="q14" value="C"> -Rp 150 Juta</label>
+                    <label class="option-label"><input type="radio" name="q14" value="D"> Rp 75 Juta</label>
+                </div>
+                <div class="feedback"></div>
+                <div class="review-text"><strong>Pembahasan:</strong> EMV = Probabilitas x Dampak. 0.15 x (-Rp 500 Juta) = -Rp 75 Juta.</div>
+            </div>
+
+            <div class="question">
+                <h4><span class="question-number">15</span> Anda membutuhkan vendor untuk mensupply server fisik yang speknya sangat standar (kabel, RAM, processor). Dokumen pengadaan apa yang paling tepat dikirimkan ke vendor?</h4>
+                <div class="options">
+                    <label class="option-label"><input type="radio" name="q15" value="A"> Request for Proposal (RFP)</label>
+                    <label class="option-label"><input type="radio" name="q15" value="B" data-correct="true"> Request for Quote (RFQ)</label>
+                    <label class="option-label"><input type="radio" name="q15" value="C"> Request for Information (RFI)</label>
+                    <label class="option-label"><input type="radio" name="q15" value="D"> Project Statement of Work</label>
+                </div>
+                <div class="feedback"></div>
+                <div class="review-text"><strong>Pembahasan:</strong> RFQ digunakan untuk membeli barang standar/komoditas yang spesifikasinya sudah jelas dan Anda hanya butuh harga (quote).</div>
+            </div>
+
+            <button type="submit" class="btn btn-success" id="submit-btn" style="width:100%;margin-top:1rem;">✅ Cek Jawaban</button>
+            <button type="button" class="btn btn-secondary" id="reset-btn" onclick="resetQuiz(false)" style="display:none;width:100%;justify-content:center;margin-top:.5rem;" >🔄 Ulangi Kuis</button>
+        </form>
+        <div id="result-container" class="result-container">
+            <h3>Skor Anda:</h3>
+            <div class="score-display" id="score">0/15</div>
+            <p id="result-message"></p>
+        </div>
+    </section>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
